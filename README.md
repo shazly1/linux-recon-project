@@ -25,7 +25,7 @@ The script collects and displays:
 
 ## How to Use
 
-chmod +x recon.sh
+chmod +x recon.zsh
 ./recon.zsh
 
 
