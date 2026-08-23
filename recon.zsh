@@ -25,7 +25,7 @@ grep -Po '^sudo.+:\K.*$' /etc/group
 
 echo "---Network Info---"
 echo "IP ADDRESS: $(hostname -I)"
-echo "Open Porets:$(ss -tuln)"
+echo "Open Ports:$(ss -tuln)"
 
 echo "---Running processes (Top 10 )---"
 ps aux --sort=-%cpu |head -11
